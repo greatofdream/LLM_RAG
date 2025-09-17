@@ -1,0 +1,15 @@
+streamlit
+chromadb
+langchain
+langchain-core
+langchain-community
+langchain-experimental
+langchain-chroma
+markdown
+unstructured[md]
+nltk
+pymupdf
+zhipuai
+httpx
+httpx-sse
+PyJWT
